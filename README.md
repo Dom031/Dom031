@@ -43,7 +43,7 @@ I specialise in backend development, database design, and building maintainable 
 - 🌍 Based in London, UK  
 - 📫 Email: [domingos_031@hotmail.com](mailto:domingos_031@hotmail.com)  
 - 💬 Fun fact: Before tech, I worked as a forager chef. Sourcing wild ingredients, working with hunters, and cooking rare meats and mushrooms for fine dining restaurants.
-- 🔭 Currently learning: **AWS**  
+- 🔭 Currently learning: **Game Development**  
 
 ---
 
